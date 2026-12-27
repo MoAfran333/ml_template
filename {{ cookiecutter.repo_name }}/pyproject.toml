@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
 	{ name = "{{ cookiecutter.author_name }}", email = "moafran123@gmail.com" },
 ]
-requires-python = ">={{ cookiecutter.python_version }}"
+requires-python = ">={{ cookiecutter.python_version_number }}"
 dependencies = []
 
 [project.scripts]

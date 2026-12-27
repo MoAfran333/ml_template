@@ -3,7 +3,7 @@
 #################################################################################
 
 PROJECT_NAME = {{ cookiecutter.module_name }}
-PYTHON_VERSION = {{ cookiecutter.python_version }}
+PYTHON_VERSION = {{ cookiecutter.python_version_number }}
 PYTHON_INTERPRETER = python3
 
 #################################################################################
