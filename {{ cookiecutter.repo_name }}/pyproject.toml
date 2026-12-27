@@ -10,7 +10,7 @@ requires-python = ">={{ cookiecutter.python_version_number }}"
 dependencies = []
 
 [project.scripts]
-ccds-template = "{{  cookiecutter.module_name }}:main"
+{{ cookiecutter.repo_name }} = "{{  cookiecutter.repo_name }}:main"
 
 [build-system]
 requires = ["uv_build>=0.13.14,<0.14.0"]
